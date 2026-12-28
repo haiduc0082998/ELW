@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LearnVerse — Học mọi thứ, vui hơn bạn tưởng</title>
+<script>try{document.documentElement.setAttribute('data-theme',localStorage.getItem('lv_theme')||'light')}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../CSS/style.css">
+</head>
+<body>
+<section class="hero">
+  <header class="site-nav">
+    <a class="brand" href="homepage.html"><span class="brand-mark"></span>LearnVerse</a>
+    <div class="nav-right">
+      <button class="theme-toggle" id="theme-toggle" title="Đổi giao diện sáng/tối" aria-label="Đổi giao diện sáng/tối">
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+      <nav class="auth-links" id="auth-links">
+        <a href="signin.html">Đăng nhập</a>
+        <a class="login" href="register.html">Đăng ký</a>
+      </nav>
+    </div>
+  </header>
+  <div class="hero-inner">
+    <div>
+      <span class="badge"><i></i>Mới: Trợ lý AI · Vẽ mạch điện · Luyện thi 10 & ĐH</span>
+      <h1>Học mọi thứ,<br><span class="grad">vui hơn bạn tưởng</span></h1>
+      <p class="lead">Dán đề vật lý để xem mạch điện tự vẽ và tự giải. Luyện đề thi vào lớp 10, THPT, đại học. Một trợ lý AI theo dõi thói quen học và nhắc bạn ôn đúng chỗ còn yếu.</p>
+      <div class="hero-cta">
+        <a class="btn btn-primary big" href="register.html" id="cta-start">Bắt đầu học miễn phí</a>
+        <a class="btn btn-ghost big" href="signin.html" id="cta-explore">Tôi đã có tài khoản</a>
+      </div>
+      <div class="hero-stats">
+        <div><b>14</b><span>mô phỏng kiểu PhET</span></div>
+        <div><b>9</b><span>trình độ tiếng Anh</span></div>
+        <div><b>190+</b><span>câu luyện thi có lời giải + đề Toán sinh ngẫu nhiên</span></div>
+        <div><b>118</b><span>nguyên tố tương tác</span></div>
+      </div>
+    </div>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="float-card fc1">
+        <h4>⚡ Mạch điện từ đề bài</h4>
+        <svg viewBox="0 0 220 90" width="100%">
+          <path d="M10 25H45M85 25H110V8H130M170 8H190V25H210M110 25V42H130M170 42H190V25M210 25V78H120M100 78H10V25" fill="none" stroke="var(--cv-ink)" stroke-width="2"/>
+          <rect x="45" y="18" width="40" height="14" fill="var(--surface)" stroke="var(--cv-ink)" stroke-width="2"/>
+          <rect x="130" y="1" width="40" height="14" fill="var(--surface)" stroke="var(--cv-ink)" stroke-width="2"/>
+          <rect x="130" y="35" width="40" height="14" fill="var(--surface)" stroke="var(--cv-ink)" stroke-width="2"/>
+          <path d="M104 68V88M116 72V84" stroke="var(--cv-ink)" stroke-width="3"/>
+          <path d="M10 25H45M210 25V78" fill="none" stroke="var(--c-circ)" stroke-width="2.5" stroke-dasharray="2 12" class="flow" style="animation-duration:1.2s"/>
+        </svg>
+        <div class="note">R<sub>tđ</sub> = 9 Ω · I = 2 A</div>
+      </div>
+      <div class="float-card fc2">
+        <h4>🤖 Trợ lý AI</h4>
+        <div class="chat-bubble">Bạn học hiệu quả nhất lúc <b>20h–22h</b>. Hôm nay hãy ôn <b>Hệ thức Vi-ét</b> nhé!</div>
+      </div>
+      <div class="float-card fc3">
+        <h4>📊 Thời gian học tuần này</h4>
+        <div class="mini-bars"><span style="height:40%"></span><span style="height:65%"></span><span style="height:30%"></span><span style="height:85%"></span><span style="height:55%"></span><span style="height:100%;background:var(--accent2)"></span><span style="height:70%"></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <h2>Bạn có thể học gì?</h2>
+  <p class="sub">Mỗi khu được thiết kế để bạn vừa chơi vừa học — thử nghiệm, sai, sửa và lên cấp.</p>
+  <div class="grid cols-3">
+    <div class="card art-card" data-art="ai">
+      <div class="card-art"></div>
+      <h3>Trợ lý AI <span class="new">MỚI</span></h3>
+      <p>Phân tích giờ học, độ chính xác, từ hay sai → lập kế hoạch học mỗi ngày và trả lời câu hỏi của bạn.</p>
+      <a class="tag-open" href="main.html#ai" style="color:var(--c-ai)">Gặp trợ lý →</a>
+    </div>
+    <div class="card art-card" data-art="circuit">
+      <div class="card-art"></div>
+      <h3>Mạch điện <span class="new">MỚI</span></h3>
+      <p>Nhập đề bài → tự vẽ sơ đồ, mô phỏng dòng điện, đèn sáng/tối và lời giải từng bước. Hoặc tự lắp mạch.</p>
+      <a class="tag-open" href="main.html#circuit" style="color:var(--c-circ)">Vẽ mạch →</a>
+    </div>
+    <div class="card art-card" data-art="exam">
+      <div class="card-art"></div>
+      <h3>Luyện thi 10 & ĐH <span class="new">MỚI</span></h3>
+      <p>Toán, Văn, Anh, KHTN, Lý, Hóa, Sinh, Sử. Đề theo cấu trúc mới, có thi thử bấm giờ và lời giải chi tiết.</p>
+      <a class="tag-open" href="main.html#exam" style="color:var(--c-exam)">Luyện đề →</a>
+    </div>
+    <div class="card art-card" data-art="language">
+      <div class="card-art"></div>
+      <h3>Khóa học từ vựng</h3>
+      <p>Kích hoạt khóa học miễn phí, mở bài theo tiến độ. 9 dạng bài: nhìn hình, nối từ, ghép câu, viết câu, nghe viết… và ôn tập ngắt quãng.</p>
+      <a class="tag-open" href="main.html#language" style="color:var(--c-lang)">Học từ vựng →</a>
+    </div>
+    <div class="card art-card" data-art="physics">
+      <div class="card-art"></div>
+      <h3>Vật lý</h3>
+      <p>Con lắc đơn, con lắc lò xo, ném xiên, sóng cơ — chỉnh tham số và quan sát ngay.</p>
+      <a class="tag-open" href="main.html#physics" style="color:var(--c-phys)">Mở phòng thí nghiệm →</a>
+    </div>
+    <div class="card art-card" data-art="chemistry">
+      <div class="card-art"></div>
+      <h3>Hóa học</h3>
+      <p>Bảng tuần hoàn 118 nguyên tố, tìm kiếm nhanh, cấu hình electron và mô hình Bohr.</p>
+      <a class="tag-open" href="main.html#chemistry" style="color:var(--c-chem)">Mở bảng tuần hoàn →</a>
+    </div>
+    <div class="card art-card" data-art="math">
+      <div class="card-art"></div>
+      <h3>Toán & Hình học</h3>
+      <p>Vẽ nhiều đồ thị cùng lúc, phóng to, dò tọa độ. Dán đề hình học để hệ thống vẽ hình chính xác.</p>
+      <a class="tag-open" href="main.html#math" style="color:var(--c-math)">Vẽ đồ thị →</a>
+    </div>
+    <div class="card art-card" data-art="code">
+      <div class="card-art"></div>
+      <h3>Lập trình</h3>
+      <p>Sân chơi HTML · CSS · JavaScript chạy trực tiếp, có console báo lỗi bằng tiếng Việt.</p>
+      <a class="tag-open" href="main.html#code" style="color:var(--c-code)">Mở sân chơi →</a>
+    </div>
+    <div class="card art-card" data-art="code">
+      <div class="card-art"></div>
+      <h3>30 khóa học 8 môn <span class="new">MỚI</span></h3>
+      <p>Toán, Lý, Hóa, Sinh, Văn, Sử, Địa và Tin học: lý thuyết minh họa, thực hành, kiểm tra. Học Python với bài tập chấm tự động.</p>
+      <a class="tag-open" href="main.html#courses" style="color:var(--c-chem)">Xem khóa học →</a>
+    </div>
+    <div class="card art-card" data-art="sims">
+      <div class="card-art"></div>
+      <h3>Phòng mô phỏng <span class="new">MỚI</span></h3>
+      <p>14 thí nghiệm ảo kiểu PhET: khúc xạ ánh sáng, thấu kính, chất khí, va chạm, quỹ đạo, xây nguyên tử, cân bằng PTHH, pH…</p>
+      <a class="tag-open" href="main.html#sims" style="color:var(--c-geo)">Vào phòng thí nghiệm →</a>
+    </div>
+    <div class="card art-card" data-art="biology">
+      <div class="card-art"></div>
+      <h3>Sinh học <span class="new">MỚI</span></h3>
+      <p>Tế bào bấm được, dịch mã ADN → protein có đột biến, bảng Punnett lai Mendel, cơ thể người.</p>
+      <a class="tag-open" href="main.html#biology" style="color:var(--c-bio)">Vào phòng thí nghiệm →</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="padding-top:10px">
+  <h2>Học theo chủ đề bạn mê 🎨</h2>
+  <p class="sub">Thích xe tăng? Bài ném xiên thành xe tăng bắn đạn tập, bài áp suất dùng bánh xích, có bộ từ vựng riêng về xe tăng. Không thấy sở thích của bạn? Gõ vào — AI tạo chủ đề mới.</p>
+  <div class="theme-strip" id="theme-strip"></div>
+</section>
+
+<section class="section" style="padding-top:20px">
+  <h2>Học như thế nào?</h2>
+  <p class="sub">Ba bước đơn giản — chỉ cần một tài khoản miễn phí.</p>
+  <div class="steps">
+    <div class="step"><div class="num">1</div><h3>Chọn trình độ</h3><p>Cho biết bạn học lớp mấy — LearnVerse tự chọn bộ từ vựng và đề thi phù hợp.</p></div>
+    <div class="step"><div class="num">2</div><h3>Thực hành ngay</h3><p>Không chỉ đọc: bạn giải mạch điện, làm đề, kéo mô phỏng, lật flashcard.</p></div>
+    <div class="step"><div class="num">3</div><h3>AI đồng hành</h3><p>Trợ lý ghi nhận thói quen, tìm điểm yếu và mỗi ngày gợi ý việc nên học tiếp theo.</p></div>
+  </div>
+</section>
+
+<div style="padding:0 24px">
+  <div class="cta-band">
+    <h2>Sẵn sàng bắt đầu chưa?</h2>
+    <p>Tạo tài khoản trong 30 giây, hoặc dùng thử ngay không cần đăng ký.</p>
+    <a class="btn big" href="register.html" id="cta-bottom">Tạo tài khoản miễn phí</a>
+  </div>
+</div>
+
+<footer>LearnVerse — Học mọi thứ, mọi nơi. Dữ liệu học tập được lưu trên trình duyệt của bạn.</footer>
+
+<script src="../JS/illustrations.js"></script>
+<script>
+(function(){
+  if (window.LV_ART) {
+    document.querySelectorAll('.art-card').forEach(function(c){ c.querySelector('.card-art').innerHTML = LV_ART.module(c.getAttribute('data-art')).replace('viewBox="0 0 320 140"', 'viewBox="96 0 224 140"'); });
+    var names = { tank: 'Xe tăng', football: 'Bóng đá', space: 'Vũ trụ', dino: 'Khủng long', car: 'Đua xe', animal: 'Thú cưng', music: 'Âm nhạc', game: 'Game', plane: 'Máy bay', robot: 'Robot', ocean: 'Đại dương' };
+    document.getElementById('theme-strip').innerHTML = Object.keys(names).map(function(k){ return '<div class="theme-pick">' + LV_ART.theme(k) + '<b>' + names[k] + '</b></div>'; }).join('') + '<div class="theme-pick">' + LV_ART.theme('star') + '<b>Sở thích của bạn…</b></div>';
+  }
+  var themeBtn = document.getElementById('theme-toggle');
+  themeBtn.addEventListener('click', function(){
+    var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+    document.documentElement.setAttribute('data-theme', next);
+    try { localStorage.setItem('lv_theme', next); } catch(e){}
+  });
+  var u = null;
+  try { u = JSON.parse(localStorage.getItem('lv_user') || 'null'); } catch(e){}
+  if (u && u.name) {
+    var s = document.getElementById('cta-start');
+    s.textContent = 'Vào học tiếp, ' + u.name; s.href = 'main.html';
+    var ex = document.getElementById('cta-explore'); ex.textContent = 'Gặp Trợ lý AI'; ex.href = 'main.html#ai';
+    document.getElementById('cta-bottom').textContent = 'Vào trung tâm học tập'; document.getElementById('cta-bottom').href = 'main.html';
+    document.getElementById('auth-links').innerHTML = '<a class="login" href="main.html">Vào học</a>';
+  }
+})();
+</script>
+</body>
+</html>
